@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "movies-service": {
+      "command": "C:\\Program Files\\Java\\jdk-25\\bin\\java.exe",
+      "args": [
+        "-jar",
+        "{your_path}\\movies-service\\target\\movies-service-0.0.1-SNAPSHOT.jar"
+      ]
+    }
+  }
+}
